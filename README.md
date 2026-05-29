@@ -1,28 +1,28 @@
-# 🌊 Weather Alpha Terminal
+# Weather Alpha Terminal
 
 **ENSO-Driven Market Intelligence Dashboard**
 
 A premium, real-time-styled trading dashboard that explores the relationship between El Niño–Southern Oscillation (ENSO) climate events and financial market sector performance. Built with React, Recharts, and TailwindCSS v4.
 
-> ⚠️ **Disclaimer**: This application uses simulated data for research and educational purposes only. It does not constitute financial advice.
+> **Disclaimer**: This application uses simulated data for research and educational purposes only. It does not constitute financial advice.
 
 ---
 
-## 📸 Overview
+## Overview
 
 Weather Alpha Terminal is an interactive research tool that models how ENSO climate phases (El Niño, La Niña, Neutral) historically impact various S&P 500 sectors. Users can configure climate scenarios, adjust risk parameters, and explore dynamic visualizations of sector-level expected returns, correlations, and portfolio strategies.
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎛️ Interactive Control Panel
-- **ENSO Phase Selection** — Toggle between El Niño 🔴, La Niña 🔵, and Neutral ⚪ climate phases
+### Interactive Control Panel
+- **ENSO Phase Selection** — Toggle between El Niño, La Niña, and Neutral climate phases
 - **Intensity Levels** — Weak, Moderate, Strong, and Extreme intensity modifiers
 - **Risk Tolerance** — Conservative, Moderate, and Aggressive risk profiles
 - **Investment Horizon** — 3M, 6M, 1Y, and 2Y time horizons
 
-### 📊 Dashboard Widgets
+### Dashboard Widgets
 
 | Widget | Description |
 |---|---|
@@ -37,7 +37,7 @@ Weather Alpha Terminal is an interactive research tool that models how ENSO clim
 | **Historical Chart** | Multi-sector bar chart vs S&P 500 line overlay for past ENSO events, with toggleable sector filters |
 | **Ticker Board** | Full data table with signal badges, returns, volatility, Sharpe ratios, and trade rationales |
 
-### 🎨 Design
+### Design
 - Dark glassmorphism UI with ambient glow orbs and scan-line overlay
 - Staggered fade-in-up entrance animations
 - Monospace (JetBrains Mono) + sans-serif (Inter) typography system
@@ -46,7 +46,7 @@ Weather Alpha Terminal is an interactive research tool that models how ENSO clim
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -59,7 +59,7 @@ Weather Alpha Terminal is an interactive research tool that models how ENSO clim
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v18+)
@@ -90,7 +90,7 @@ npm run preview
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 weather_research/
@@ -121,7 +121,7 @@ weather_research/
 
 ---
 
-## 📚 Concepts & Data Sources
+## Concepts & Data Sources
 
 This dashboard is grounded in research on how ENSO climate patterns affect commodity markets, energy demand, agricultural yields, and broader economic sectors:
 
@@ -134,12 +134,12 @@ This dashboard is grounded in research on how ENSO climate patterns affect commo
 
 ---
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
 <p align="center">
-  <sub>Built with ⚡ by Vansh Patel — Weather Alpha Terminal v2.0</sub>
+  <sub>Built by Vansh Patel — Weather Alpha Terminal v2.0</sub>
 </p>
