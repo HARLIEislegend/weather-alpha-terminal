@@ -69,7 +69,7 @@ Weather Alpha Terminal is an interactive research tool that models how ENSO clim
 
 ```bash
 # Clone the repository
-git clone https://github.com/vanshpatel/weather-alpha-terminal.git
+git clone https://github.com/HARLIEislegend/weather-alpha-terminal.git
 cd weather-alpha-terminal
 
 # Install dependencies
